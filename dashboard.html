@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Modern Gypsum Ceiling Projects — Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-left">
+      <h1>Gypsum & Paint Team Dashboard</h1>
+      <p class="muted small">Showing timeline calendars for gypsum & paint teams (cumulative across projects)</p>
+    </div>
+    <nav class="header-actions">
+      <a class="btn ghost" href="index.html">Back to Planner</a>
+      <button id="download-dashboard" class="btn">Download Dashboard</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2 class="small">Team Timelines</h2>
+      <p class="muted small">Each calendar spans from earliest start to latest end for tasks belonging to that team across all projects. Project tasks use distinct colors.</p>
+    </section>
+
+    <section id="calendars-container" class="calendars-container card"></section>
+
+    <footer class="card footer muted small">
+      Dashboard — Gypsum & Paint teams only (case-insensitive match).
+    </footer>
+  </main>
+
+  <!-- libs & scripts -->
+  <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+  <script src="utils.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

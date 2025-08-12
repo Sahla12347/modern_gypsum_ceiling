@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Modern Gypsum Ceiling Projects</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-left">
+      <h1>Modern Gypsum Ceiling Projects</h1>
+      <p class="muted small">Local planner — manage areas, tasks, teams & timelines</p>
+    </div>
+    <nav class="header-actions">
+      <a class="btn ghost" href="dashboard.html">Dashboard (Gypsum & Paint)</a>
+      <button id="download-page" class="btn">Download Page</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card project-controls">
+      <div class="row wrap">
+        <label for="project-select" class="muted">Project</label>
+        <select id="project-select" class="select"></select>
+        <div class="btn-group">
+          <button id="new-project" class="btn primary">New Project</button>
+          <button id="delete-project" class="btn danger">Delete Project</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="project-area" class="card">
+      <header class="section-header">
+        <div>
+          <h2 id="project-title">—</h2>
+          <div id="project-sub" class="muted small">Edit areas and tasks below</div>
+        </div>
+        <div>
+          <button id="add-area" class="btn">Add New Area</button>
+        </div>
+      </header>
+
+      <div id="areas-container" class="areas-container"></div>
+    </section>
+
+    <section class="views card">
+      <div class="row space-between">
+        <div class="view-buttons">
+          <button class="btn view-btn" data-view="gantt">Gantt View</button>
+          <button class="btn view-btn" data-view="calendars">Calendar View</button>
+          <button class="btn view-btn" data-view="teams">Teams & Legend</button>
+        </div>
+        <small class="muted">Changes auto-save to localStorage</small>
+      </div>
+
+      <div id="view-output" class="view-output"></div>
+    </section>
+
+    <footer class="card footer muted small">
+      Modern Gypsum Ceiling Projects — local planner • Designed for clarity & decision making
+    </footer>
+  </main>
+
+  <!-- html2canvas -->
+  <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+  <!-- utilities and main script -->
+  <script src="utils.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
